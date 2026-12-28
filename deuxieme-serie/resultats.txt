@@ -1,0 +1,91 @@
+== Confirmation, 30 nouvelles graines
+C18 Chebyshev I low-pass 8, model 7    J* 8.9e-05 Jpso/J*   43.78 A  6/30 - B+ HV N0.000 L0.284 Q0.435 D0.555 | 1.05: L3894 Q3388 D2819 (-17%) | 2: Q2798 D2195 (-22%)
+C23 Chebyshev II high-pass 8, model 7  J* 1.5e-05 Jpso/J*   56.79 A  1/30 - B+ HV N0.000 L0.363 Q0.464 D0.577 | 1.05: L3423 Q2990 D2492 (-17%) | 2: Q2467 D1837 (-26%)
+C51 Chebyshev II low-pass 8, model 6   J* 1.4e-05 Jpso/J*   61.70 A  0/30 - B  HV N0.000 L0.259 Q0.355 D0.488 | 1.05: L3405 Q2870 D2588 (-10%) | 2: Q2577 D2006 (-22%)
+C61 Butterworth band-stop 8, model 6   J* 3.9e-05 Jpso/J*   48.27 A 18/30 A -  HV N0.000 L0.491 Q0.543 D0.551 | 1.05: L2387 Q1987 D1987 (+0%) | 2: Q1623 D1623 (+0%)
+C62 Chebyshev I band-stop 8, model 6   J* 8.3e-04 Jpso/J*    7.30 A 14/30 - -  HV N0.047 L0.581 Q0.634 D0.657 | 1.05: L2134 Q1924 D1841 (-4%) | 2: Q1363 D1223 (-10%)
+C63 Chebyshev II band-stop 8, model 6  J* 9.5e-05 Jpso/J*    5.20 A  0/30 - -  HV N0.013 L0.513 Q0.587 D0.621 | 1.05: L2325 Q1965 D1920 (-2%) | 2: Q1618 D1419 (-12%)
+C64 elliptic band-stop 8, model 6      J* 1.1e-03 Jpso/J*    5.49 A 18/30 A -  HV N0.096 L0.559 Q0.630 D0.654 | 1.05: L2038 Q1824 D1775 (-3%) | 2: Q1442 D1323 (-8%)
+n 7 A 2 B 3 B+ 2 A&B [] A&B+ []
+Q gagne >=5% a 1.05 0 [] a 2 0 HV DCR>Q 7 HV DCR>NSGA 7 HV DCR>PSO 7 HV DCR>LS 7
+mediane DCR/Q 1.05 -4.31392931392931 DCR/LS -17.419354838709676
+mediane DCR/Q 2 -12.299134734239804 DCR/LS -20.429407937540667
+
+== Etape 1 corrigee, 64 systemes, 10 executions
+1.05 DCR/Q n 59 med -5.3 min -20.5 max 2.8 <=-10 16 <=-5 30 >0 ['C6'] | DCR/LS n 59 med -20.2 min -36.7 max -1.0
+  non atteint : Q ['C19', 'C20', 'C27', 'C52', 'C56'] DCR ['C19', 'C27']
+2 DCR/Q n 63 med -8.1 min -26.8 max 0.0 <=-10 29 <=-5 40 >0 [] | DCR/LS n 62 med -22.1 min -40.2 max 0.0
+  non atteint : Q ['C56'] DCR []
+modele 4 16 A [] B 1 d2 med -1.8 HV gain med 0.009
+modele 5 16 A [] B 10 d2 med -3.8 HV gain med 0.014
+modele 6 16 A ['C51', 'C61', 'C62', 'C63', 'C64'] B 11 d2 med -13.2 HV gain med 0.056
+modele 7 16 A ['C18', 'C23'] B 11 d2 med -16.2 HV gain med 0.068
+min dHV (np.float64(0.000761576632565375), 'C45') 3.5254980732707397e-12
+C1  Butterworth low-pass 6, model 5    J* 9.7e-06 Jpso/J*   28.91 A  1/10 - B  HV N0.000 L0.399 Q0.466 D0.541 | 1.05: L2123 Q1789 D1650 (-8%) | 2: Q1571 D1339 (-15%)
+C2  Chebyshev I low-pass 6, model 5    J* 1.9e-04 Jpso/J*    9.26 A  0/10 - B+ HV N0.000 L0.482 Q0.573 D0.614 | 1.05: L2114 Q1898 D1618 (-15%) | 2: Q1390 D1332 (-4%)
+C3  Chebyshev II low-pass 6, model 5   J* 1.5e-05 Jpso/J*   50.27 A  0/10 - B+ HV N0.000 L0.261 Q0.406 D0.498 | 1.05: L2430 Q2288 D2017 (-12%) | 2: Q1914 D1628 (-15%)
+C4  elliptic low-pass 6, model 5       J* 3.5e-04 Jpso/J*    6.29 A  0/10 - B  HV N0.002 L0.485 Q0.598 D0.632 | 1.05: L2245 Q1912 D1775 (-7%) | 2: Q1566 D1400 (-11%)
+C5  Butterworth high-pass 6, model 5   J* 1.5e-05 Jpso/J*    7.97 A  0/10 - B+ HV N0.000 L0.422 Q0.564 D0.577 | 1.05: L2167 Q1630 D1456 (-11%) | 2: Q1219 D1219 (+0%)
+C6  Chebyshev I high-pass 6, model 5   J* 2.5e-04 Jpso/J*    3.83 A  0/10 - -  HV N0.002 L0.562 Q0.627 D0.650 | 1.05: L1783 Q1521 D1564 (+3%) | 2: Q1265 D1186 (-6%)
+C7  Chebyshev II high-pass 6, model 5  J* 1.8e-05 Jpso/J*   14.37 A  0/10 - B  HV N0.000 L0.471 Q0.539 D0.584 | 1.05: L2170 Q1824 D1713 (-6%) | 2: Q1445 D1272 (-12%)
+C8  elliptic high-pass 6, model 5      J* 3.9e-04 Jpso/J*    5.97 A  0/10 - -  HV N0.031 L0.497 Q0.593 D0.623 | 1.05: L1950 Q1678 D1653 (-1%) | 2: Q1308 D1242 (-5%)
+C9  Butterworth band-pass 6, model 5   J* 4.0e-04 Jpso/J*    1.09 A  0/10 - B  HV N0.195 L0.605 Q0.670 D0.685 | 1.05: L1516 Q1418 D1290 (-9%) | 2: Q1038 D1020 (-2%)
+C10 Chebyshev I band-pass 6, model 5   J* 1.9e-03 Jpso/J*    1.04 A  1/10 - -  HV N0.374 L0.642 Q0.715 D0.726 | 1.05: L1453 Q1206 D1200 (-0%) | 2: Q935 D886 (-5%)
+C11 Chebyshev II band-pass 6, model 5  J* 3.6e-04 Jpso/J*   13.91 A  1/10 - B+ HV N0.000 L0.572 Q0.681 D0.694 | 1.05: L1910 Q1656 D1464 (-12%) | 2: Q1144 D1124 (-2%)
+C12 elliptic band-pass 6, model 5      J* 2.2e-03 Jpso/J*    1.04 A  1/10 - -  HV N0.383 L0.664 Q0.727 D0.739 | 1.05: L1273 Q1183 D1183 (+0%) | 2: Q930 D899 (-3%)
+C13 Butterworth band-stop 6, model 5   J* 3.6e-04 Jpso/J*    1.04 A  0/10 - B  HV N0.236 L0.624 Q0.684 D0.694 | 1.05: L1401 Q1328 D1199 (-10%) | 2: Q981 D981 (+0%)
+C14 Chebyshev I band-stop 6, model 5   J* 1.9e-03 Jpso/J*    1.04 A  2/10 - B+ HV N0.303 L0.638 Q0.710 D0.713 | 1.05: L1397 Q1217 D1069 (-12%) | 2: Q820 D820 (+0%)
+C15 Chebyshev II band-stop 6, model 5  J* 5.2e-04 Jpso/J*    1.39 A  0/10 - -  HV N0.229 L0.626 Q0.691 D0.698 | 1.05: L1448 Q1390 D1358 (-2%) | 2: Q945 D945 (+0%)
+C16 elliptic band-stop 6, model 5      J* 2.1e-03 Jpso/J*    1.02 A  0/10 - -  HV N0.364 L0.680 Q0.725 D0.728 | 1.05: L1439 Q1083 D1061 (-2%) | 2: Q853 D851 (-0%)
+C17 Butterworth low-pass 8, model 7    J* 9.5e-06 Jpso/J*   19.29 A  2/10 - B+ HV N0.000 L0.311 Q0.486 D0.584 | 1.05: L3610 Q2652 D2284 (-14%) | 2: Q2182 D1683 (-23%)
+C18 Chebyshev I low-pass 8, model 7    J* 8.9e-05 Jpso/J*   46.03 A  5/10 A B+ HV N0.000 L0.281 Q0.415 D0.549 | 1.05: L3891 Q3388 D2819 (-17%) | 2: Q2888 D2195 (-24%)
+C19 Chebyshev II low-pass 8, model 7   J* 1.2e-05 Jpso/J*   56.41 A  0/10 - -  HV N0.000 L0.332 Q0.424 D0.525 | 1.05: Linf Qinf Dinf (+nan%) | 2: Q2636 D2147 (-19%)
+C20 elliptic low-pass 8, model 7       J* 2.1e-05 Jpso/J*  119.38 A  0/10 - B+ HV N0.000 L0.263 Q0.346 D0.478 | 1.05: Linf Qinf D3475 (-100%) | 2: Q3078 D2539 (-17%)
+C21 Butterworth high-pass 8, model 7   J* 1.4e-05 Jpso/J*   27.69 A  0/10 - B+ HV N0.000 L0.393 Q0.542 D0.614 | 1.05: L3380 Q2560 D2252 (-12%) | 2: Q2038 D1747 (-14%)
+C22 Chebyshev I high-pass 8, model 7   J* 1.4e-04 Jpso/J*    6.10 A  0/10 - B  HV N0.000 L0.449 Q0.564 D0.628 | 1.05: L3366 Q2852 D2588 (-9%) | 2: Q2212 D1913 (-13%)
+C23 Chebyshev II high-pass 8, model 7  J* 1.5e-05 Jpso/J*   91.47 A  8/10 A B+ HV N0.000 L0.340 Q0.439 D0.560 | 1.05: L3408 Q3010 D2492 (-17%) | 2: Q2478 D1837 (-26%)
+C24 elliptic high-pass 8, model 7      J* 2.7e-05 Jpso/J*   91.08 A  0/10 - B+ HV N0.000 L0.244 Q0.347 D0.479 | 1.05: L4400 Q3852 D3062 (-21%) | 2: Q3178 D2326 (-27%)
+C25 Butterworth band-pass 8, model 7   J* 2.9e-05 Jpso/J*   36.91 A  0/10 - B  HV N0.000 L0.443 Q0.500 D0.558 | 1.05: L2839 Q2526 D2301 (-9%) | 2: Q2053 D1859 (-9%)
+C26 Chebyshev I band-pass 8, model 7   J* 5.4e-04 Jpso/J*    7.99 A  0/10 - B  HV N0.003 L0.543 Q0.622 D0.661 | 1.05: L2819 Q2256 D2088 (-7%) | 2: Q1573 D1495 (-5%)
+C27 Chebyshev II band-pass 8, model 7  J* 6.0e-05 Jpso/J*   32.43 A  0/10 - -  HV N0.000 L0.410 Q0.488 D0.608 | 1.05: L3391 Qinf Dinf (+nan%) | 2: Q2462 D1908 (-23%)
+C28 elliptic band-pass 8, model 7      J* 7.5e-04 Jpso/J*    6.81 A  4/10 - B  HV N0.047 L0.566 Q0.622 D0.676 | 1.05: L2570 Q2250 D2051 (-9%) | 2: Q1737 D1479 (-15%)
+C29 Butterworth band-stop 8, model 7   J* 3.6e-05 Jpso/J*   34.94 A  3/10 - -  HV N0.000 L0.489 Q0.548 D0.576 | 1.05: L2727 Q2354 D2278 (-3%) | 2: Q1906 D1776 (-7%)
+C30 Chebyshev I band-stop 8, model 7   J* 6.1e-04 Jpso/J*    4.84 A  0/10 - -  HV N0.026 L0.626 Q0.682 D0.696 | 1.05: L2197 Q2026 D1942 (-4%) | 2: Q1416 D1360 (-4%)
+C31 Chebyshev II band-stop 8, model 7  J* 7.6e-05 Jpso/J*    5.89 A  0/10 - -  HV N0.000 L0.541 Q0.592 D0.617 | 1.05: L2515 Q2171 D2075 (-4%) | 2: Q1742 D1635 (-6%)
+C32 elliptic band-stop 8, model 7      J* 7.8e-04 Jpso/J*    4.89 A  0/10 - B  HV N0.086 L0.582 Q0.652 D0.702 | 1.05: L2296 Q2138 D2025 (-5%) | 2: Q1626 D1341 (-18%)
+C33 Butterworth low-pass 6, model 4    J* 3.6e-05 Jpso/J*   16.08 A  0/10 - -  HV N0.000 L0.447 Q0.526 D0.552 | 1.05: L1685 Q1399 D1384 (-1%) | 2: Q1156 D1137 (-2%)
+C34 Chebyshev I low-pass 6, model 4    J* 1.1e-03 Jpso/J*    5.55 A  0/10 - -  HV N0.068 L0.605 Q0.670 D0.697 | 1.05: L1468 Q1182 D1123 (-5%) | 2: Q846 D754 (-11%)
+C35 Chebyshev II low-pass 6, model 4   J* 7.0e-05 Jpso/J*   12.66 A  0/10 - -  HV N0.000 L0.494 Q0.528 D0.578 | 1.05: L1610 Q1458 D1424 (-2%) | 2: Q1248 D1185 (-5%)
+C36 elliptic low-pass 6, model 4       J* 1.0e-03 Jpso/J*    3.99 A  0/10 - -  HV N0.119 L0.536 Q0.627 D0.669 | 1.05: L1536 Q1215 D1215 (+0%) | 2: Q1074 D905 (-16%)
+C37 Butterworth high-pass 6, model 4   J* 3.8e-05 Jpso/J*    4.37 A  0/10 - -  HV N0.000 L0.540 Q0.582 D0.583 | 1.05: L1336 Q1291 D1275 (-1%) | 2: Q1041 D1041 (+0%)
+C38 Chebyshev I high-pass 6, model 4   J* 1.1e-03 Jpso/J*    1.00 A  0/10 - -  HV N0.315 L0.613 Q0.704 D0.710 | 1.05: L1300 Q1104 D1085 (-2%) | 2: Q795 D795 (+0%)
+C39 Chebyshev II high-pass 6, model 4  J* 7.8e-05 Jpso/J*    5.07 A  0/10 - -  HV N0.004 L0.533 Q0.600 D0.616 | 1.05: L1585 Q1307 D1263 (-3%) | 2: Q1033 D1033 (+0%)
+C40 elliptic high-pass 6, model 4      J* 9.7e-04 Jpso/J*    1.81 A  0/10 - -  HV N0.105 L0.607 Q0.682 D0.692 | 1.05: L1471 Q1162 D1136 (-2%) | 2: Q899 D857 (-5%)
+C41 Butterworth band-pass 6, model 4   J* 5.6e-04 Jpso/J*    1.01 A  0/10 - -  HV N0.108 L0.617 Q0.694 D0.701 | 1.05: L1264 Q1091 D1091 (+0%) | 2: Q855 D786 (-8%)
+C42 Chebyshev I band-pass 6, model 4   J* 2.5e-03 Jpso/J*    1.00 A  0/10 - -  HV N0.316 L0.695 Q0.729 D0.737 | 1.05: L940 Q940 D931 (-1%) | 2: Q712 D699 (-2%)
+C43 Chebyshev II band-pass 6, model 4  J* 4.3e-04 Jpso/J*   15.36 A  2/10 - B+ HV N0.000 L0.497 Q0.616 D0.652 | 1.05: L1646 Q1492 D1338 (-10%) | 2: Q1098 D974 (-11%)
+C44 elliptic band-pass 6, model 4      J* 2.9e-03 Jpso/J*    1.00 A  0/10 - -  HV N0.311 L0.700 Q0.741 D0.750 | 1.05: L1097 Q883 D871 (-1%) | 2: Q736 D723 (-2%)
+C45 Butterworth band-stop 6, model 4   J* 4.2e-04 Jpso/J*    1.00 A  0/10 - -  HV N0.040 L0.584 Q0.650 D0.651 | 1.05: L1142 Q1041 D1041 (+0%) | 2: Q859 D842 (-2%)
+C46 Chebyshev I band-stop 6, model 4   J* 2.4e-03 Jpso/J*    1.00 A  0/10 - -  HV N0.216 L0.688 Q0.707 D0.710 | 1.05: L1140 Q914 D898 (-2%) | 2: Q727 D727 (+0%)
+C47 Chebyshev II band-stop 6, model 4  J* 7.6e-04 Jpso/J*    1.00 A  0/10 - -  HV N0.319 L0.665 Q0.695 D0.698 | 1.05: L1131 Q892 D892 (+0%) | 2: Q763 D763 (+0%)
+C48 elliptic band-stop 6, model 4      J* 2.6e-03 Jpso/J*    1.00 A  1/10 - -  HV N0.237 L0.670 Q0.697 D0.701 | 1.05: L945 Q828 D828 (+0%) | 2: Q727 D727 (+0%)
+C49 Butterworth low-pass 8, model 6    J* 9.6e-06 Jpso/J*   43.21 A  1/10 - B+ HV N0.000 L0.341 Q0.465 D0.565 | 1.05: L2859 Q2649 D2250 (-15%) | 2: Q2250 D1664 (-26%)
+C50 Chebyshev I low-pass 8, model 6    J* 1.9e-04 Jpso/J*   28.01 A  0/10 - B+ HV N0.000 L0.418 Q0.516 D0.598 | 1.05: L2708 Q2526 D2047 (-19%) | 2: Q1966 D1597 (-19%)
+C51 Chebyshev II low-pass 8, model 6   J* 1.4e-05 Jpso/J*  117.23 A  5/10 A B+ HV N0.000 L0.308 Q0.408 D0.526 | 1.05: L3405 Q2875 D2570 (-11%) | 2: Q2562 D1991 (-22%)
+C52 elliptic low-pass 8, model 6       J* 2.3e-05 Jpso/J*  149.74 A  4/10 - B+ HV N0.000 L0.153 Q0.247 D0.427 | 1.05: Linf Qinf D2981 (-100%) | 2: Q3260 D2481 (-24%)
+C53 Butterworth high-pass 8, model 6   J* 1.5e-05 Jpso/J*   53.34 A  3/10 - B  HV N0.000 L0.412 Q0.509 D0.565 | 1.05: L2514 Q2172 D2050 (-6%) | 2: Q1856 D1623 (-13%)
+C54 Chebyshev I high-pass 8, model 6   J* 2.2e-04 Jpso/J*   20.65 A  2/10 - B+ HV N0.000 L0.468 Q0.562 D0.629 | 1.05: L2762 Q2332 D2082 (-11%) | 2: Q1876 D1536 (-18%)
+C55 Chebyshev II high-pass 8, model 6  J* 1.7e-05 Jpso/J*   27.53 A  0/10 - B  HV N0.000 L0.406 Q0.525 D0.581 | 1.05: L3019 Q2412 D2213 (-8%) | 2: Q1962 D1787 (-9%)
+C56 elliptic high-pass 8, model 6      J* 2.9e-05 Jpso/J*   67.28 A  0/10 - B+ HV N0.000 L0.124 Q0.201 D0.482 | 1.05: Linf Qinf D2790 (-100%) | 2: Qinf D2188 (-100%)
+C57 Butterworth band-pass 8, model 6   J* 3.9e-05 Jpso/J*   59.94 A  1/10 - B  HV N0.000 L0.484 Q0.535 D0.582 | 1.05: L2434 Q2257 D2115 (-6%) | 2: Q1866 D1665 (-11%)
+C58 Chebyshev I band-pass 8, model 6   J* 6.7e-04 Jpso/J*   10.18 A  0/10 - -  HV N0.000 L0.594 Q0.650 D0.679 | 1.05: L2278 Q1821 D1769 (-3%) | 2: Q1386 D1288 (-7%)
+C59 Chebyshev II band-pass 8, model 6  J* 7.7e-05 Jpso/J*   67.02 A  0/10 - B  HV N0.000 L0.442 Q0.532 D0.590 | 1.05: L2792 Q2408 D2174 (-10%) | 2: Q2047 D1764 (-14%)
+C60 elliptic band-pass 8, model 6      J* 9.7e-04 Jpso/J*    6.23 A  0/10 - B+ HV N0.037 L0.569 Q0.624 D0.680 | 1.05: L2067 Q1960 D1746 (-11%) | 2: Q1533 D1276 (-17%)
+C61 Butterworth band-stop 8, model 6   J* 3.9e-05 Jpso/J*   54.12 A  6/10 A -  HV N0.000 L0.503 Q0.553 D0.561 | 1.05: L2387 Q1987 D1987 (+0%) | 2: Q1623 D1623 (+0%)
+C62 Chebyshev I band-stop 8, model 6   J* 8.3e-04 Jpso/J*    7.48 A  6/10 A -  HV N0.045 L0.625 Q0.673 D0.694 | 1.05: L2134 Q1924 D1841 (-4%) | 2: Q1363 D1223 (-10%)
+C63 Chebyshev II band-stop 8, model 6  J* 9.5e-05 Jpso/J*   74.32 A 10/10 A -  HV N0.029 L0.557 Q0.625 D0.655 | 1.05: L2325 Q1972 D1920 (-3%) | 2: Q1619 D1419 (-12%)
+C64 elliptic band-stop 8, model 6      J* 1.1e-03 Jpso/J*    5.62 A  6/10 A -  HV N0.094 L0.567 Q0.636 D0.660 | 1.05: L2038 Q1856 D1775 (-4%) | 2: Q1420 D1323 (-7%)
+n 64 A 7 B 33 B+ 19 A&B ['C18', 'C23', 'C51'] A&B+ ['C18', 'C23', 'C51']
+Q gagne >=5% a 1.05 0 [] a 2 0 HV DCR>Q 64 HV DCR>NSGA 64 HV DCR>PSO 64 HV DCR>LS 64
+mediane DCR/Q 1.05 nan DCR/LS nan
+mediane DCR/Q 2 -8.494822683620367 DCR/LS -22.584898010390916

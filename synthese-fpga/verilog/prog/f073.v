@@ -1,0 +1,119 @@
+// x : 14 bits dont 6 de fraction ; y : 18 bits dont 7 de fraction ; accumulateur : 12 bits de fraction
+module filtre (
+  input clk, input rst,
+  input signed [1:0] c0, // 1 / 2^0
+  input signed [0:0] c1, // 0 / 2^0
+  input signed [0:0] c2, // 0 / 2^0
+  input signed [0:0] c3, // 0 / 2^0
+  input signed [1:0] c4, // -1 / 2^1
+  input signed [0:0] c5, // 0 / 2^0
+  input signed [2:0] c6, // 1 / 2^2
+  input signed [0:0] c7, // 0 / 2^0
+  input signed [2:0] c8, // 1 / 2^2
+  input signed [0:0] c9, // 0 / 2^0
+  input signed [3:0] c10, // 7 / 2^3
+  input signed [0:0] c11, // 0 / 2^0
+  input signed [2:0] c12, // -1 / 2^2
+  input signed [13:0] x,
+  output signed [17:0] y
+);
+  reg signed [13:0] x0;
+  reg signed [13:0] x1;
+  reg signed [13:0] x2;
+  reg signed [13:0] x3;
+  reg signed [13:0] x4;
+  reg signed [13:0] x5;
+  reg signed [13:0] x6;
+  reg signed [17:0] y0;
+  reg signed [17:0] y1;
+  reg signed [17:0] y2;
+  reg signed [17:0] y3;
+  reg signed [17:0] y4;
+  reg signed [17:0] y5;
+  wire signed [16:0] p0; // 1 / 2^0
+  assign p0 = x0 * c0;
+  wire signed [22:0] e_0 = p0;
+  wire signed [22:0] t0 = e_0 <<< 6;
+  wire signed [15:0] p1; // 0 / 2^0
+  assign p1 = x1 * c1;
+  wire signed [22:0] e_1 = p1;
+  wire signed [22:0] t1 = e_1 <<< 6;
+  wire signed [15:0] p2; // 0 / 2^0
+  assign p2 = x2 * c2;
+  wire signed [22:0] e_2 = p2;
+  wire signed [22:0] t2 = e_2 <<< 6;
+  wire signed [15:0] p3; // 0 / 2^0
+  assign p3 = x3 * c3;
+  wire signed [22:0] e_3 = p3;
+  wire signed [22:0] t3 = e_3 <<< 6;
+  wire signed [16:0] p4; // -1 / 2^1
+  assign p4 = x4 * c4;
+  wire signed [22:0] e_4 = p4;
+  wire signed [22:0] t4 = e_4 <<< 5;
+  wire signed [15:0] p5; // 0 / 2^0
+  assign p5 = x5 * c5;
+  wire signed [22:0] e_5 = p5;
+  wire signed [22:0] t5 = e_5 <<< 6;
+  wire signed [17:0] p6; // 1 / 2^2
+  assign p6 = x6 * c6;
+  wire signed [22:0] e_6 = p6;
+  wire signed [22:0] t6 = e_6 <<< 4;
+  wire signed [19:0] p7; // 0 / 2^0
+  assign p7 = y0 * c7;
+  wire signed [22:0] e_7 = p7;
+  wire signed [22:0] t7 = e_7 <<< 5;
+  wire signed [21:0] p8; // 1 / 2^2
+  assign p8 = y1 * c8;
+  wire signed [22:0] e_8 = p8;
+  wire signed [22:0] t8 = e_8 <<< 3;
+  wire signed [19:0] p9; // 0 / 2^0
+  assign p9 = y2 * c9;
+  wire signed [22:0] e_9 = p9;
+  wire signed [22:0] t9 = e_9 <<< 5;
+  wire signed [22:0] p10; // 7 / 2^3
+  assign p10 = y3 * c10;
+  wire signed [22:0] e_10 = p10;
+  wire signed [22:0] t10 = e_10 <<< 2;
+  wire signed [19:0] p11; // 0 / 2^0
+  assign p11 = y4 * c11;
+  wire signed [22:0] e_11 = p11;
+  wire signed [22:0] t11 = e_11 <<< 5;
+  wire signed [21:0] p12; // -1 / 2^2
+  assign p12 = y5 * c12;
+  wire signed [22:0] e_12 = p12;
+  wire signed [22:0] t12 = e_12 <<< 3;
+  wire signed [22:0] s = t0 + t1 + t2 + t3 + t4 + t5 + t6 + t7 + t8 + t9 + t10 + t11 + t12;
+  wire signed [22:0] sr = s + 23'sd16;
+  wire signed [17:0] yn = sr >>> 5;
+  assign y = y0;
+  always @(posedge clk)
+    if (rst) begin
+      x0 <= 0;
+      x1 <= 0;
+      x2 <= 0;
+      x3 <= 0;
+      x4 <= 0;
+      x5 <= 0;
+      x6 <= 0;
+      y0 <= 0;
+      y1 <= 0;
+      y2 <= 0;
+      y3 <= 0;
+      y4 <= 0;
+      y5 <= 0;
+    end else begin
+      x0 <= x;
+      x1 <= x0;
+      x2 <= x1;
+      x3 <= x2;
+      x4 <= x3;
+      x5 <= x4;
+      x6 <= x5;
+      y0 <= yn;
+      y1 <= y0;
+      y2 <= y1;
+      y3 <= y2;
+      y4 <= y3;
+      y5 <= y4;
+    end
+endmodule

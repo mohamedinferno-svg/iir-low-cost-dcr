@@ -1,0 +1,16 @@
+B1 Shynk ordre 2, modèle 1 | PSO J 5.05e-02 coût 490 | 30/30 Jmin/Jpso 1.00 coût 270 | 30/30 Jmin/Jpso 1.00 coût 232 BON
+B2 Shynk ordre 2, modèle 2 | PSO J 1.79e-05 coût 1057 | 0/30 Jmin/Jpso 11.99 coût inf | 0/30 Jmin/Jpso 16.06 coût inf 
+B3 ordre 3, modèle 2 | PSO J 3.49e-03 coût 854 | 30/30 Jmin/Jpso 1.00 coût 502 | 30/30 Jmin/Jpso 1.00 coût 417 BON
+B4 ordre 3, modèle 3 | PSO J 1.05e-05 coût 967 | 0/30 Jmin/Jpso 58.37 coût inf | 0/30 Jmin/Jpso 25.96 coût inf 
+B5 ordre 4, modèle 4 | PSO J 6.67e-05 coût 1967 | 0/30 Jmin/Jpso 35.17 coût inf | 0/30 Jmin/Jpso 5.84 coût inf 
+B6 ordre 5, modèle 4 | PSO J 1.58e-04 coût 2064 | 0/30 Jmin/Jpso 13.70 coût inf | 0/30 Jmin/Jpso 3.98 coût inf 
+B7 ordre 5, modèle 5 | PSO J 5.32e-05 coût 2665 | 0/30 Jmin/Jpso 47.11 coût inf | 3/30 Jmin/Jpso 5.75 coût inf 
+B8 ordre 2 (1,2 ; 0,6), modèle 2 | PSO J 8.80e-05 coût 604 | 1/30 Jmin/Jpso 1.65 coût inf | 19/30 Jmin/Jpso 1.02 coût 519 BON
+B9 ordre 2 (1,25 ; 0,25), modèle 2 | PSO J 4.59e-05 coût 675 | 0/30 Jmin/Jpso 3.21 coût inf | 23/30 Jmin/Jpso 1.00 coût 551 BON
+B10 ordre 2 (1,4 ; 0,49), modèle 2 | PSO J 2.72e-04 coût 737 | 0/30 Jmin/Jpso 10.00 coût inf | 2/30 Jmin/Jpso 20.79 coût inf 
+B11 ordre 6, modèle 6 | PSO J 7.52e-03 coût 4504 | 0/30 Jmin/Jpso 3.77 coût inf | 19/30 Jmin/Jpso 1.00 coût 3937 BON
+B12 Butterworth ordre 6, modèle 5 | PSO J 2.21e-04 coût 2573 | 0/30 Jmin/Jpso 11.66 coût inf | 0/30 Jmin/Jpso 2.01 coût inf 
+B13 Tchebychev ordre 6, modèle 5 | PSO J 8.80e-04 coût 2872 | 0/30 Jmin/Jpso 6.89 coût inf | 1/30 Jmin/Jpso 1.69 coût inf 
+B14 Butterworth ordre 8, modèle 7 | PSO J 1.85e-04 coût 3886 | 0/30 Jmin/Jpso 40.87 coût inf | 4/30 Jmin/Jpso 4.48 coût inf 
+B15 Coupe-bande ordre 8, modèle 7 | PSO J 1.68e-03 coût 3791 | 0/30 Jmin/Jpso 5.80 coût inf | 15/30 Jmin/Jpso 1.05 coût inf BON
+['B1', 'B3', 'B8', 'B9', 'B11', 'B15']

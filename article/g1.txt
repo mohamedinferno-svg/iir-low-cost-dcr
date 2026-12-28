@@ -1,0 +1,64 @@
+HV DCR vs PSO+BWO sig+ 15 sig- 0 ns [] max p sig 1.5200878293056915e-10 min A 1.0
+HV DCR vs LS+arrondi sig+ 15 sig- 0 ns [] max p sig 1.5200878293056915e-10 min A 1.0
+HV DCR vs Skaf-Boyd sig+ 15 sig- 0 ns [] max p sig 1.5200878293056915e-10 min A 1.0
+HV DCR vs FR sig+ 15 sig- 0 ns [] max p sig 1.5200878293056915e-10 min A 1.0
+HV DCR vs NSGA-II sig+ 15 sig- 0 ns [] max p sig 8.482462779041831e-12 min A 1.0
+HV DCR vs Deb_5_100_1 sig+ 15 sig- 0 ns [] max p sig 1.5200878293056915e-10 min A 1.0
+HV DCR vs Q-NSGA-II sig+ 10 sig- 2 ns ['B2', 'B9'] max p sig 0.01799380575238475 min A 0.0
+1.05 LS+arrondi all med -6.8 min -28.3 max 0.0 10 5 0 | 1.05 LS+arrondi hi med -22.3 min -28.3 max 0.0 6 1 0 | 1.05 LS+arrondi lo med -1.9 min -7.7 max 0.0 4 4 0 | 
+1.05 Skaf-Boyd all med -12.6 min -31.0 max 0.0 12 3 0 | 1.05 Skaf-Boyd hi med -20.5 min -31.0 max -2.8 7 0 0 | 1.05 Skaf-Boyd lo med -6.3 min -15.3 max 0.0 5 3 0 | 
+1.05 FR all med -2.1 min -22.6 max 3.0 9 5 1 | 1.05 FR hi med -15.3 min -22.6 max 3.0 6 0 1 | 1.05 FR lo med 0.0 min -6.4 max 0.0 3 5 0 | 
+1.05 Q-NSGA-II all med 0.0 min -20.0 max 9.1 6 8 1 | 1.05 Q-NSGA-II hi med -7.8 min -20.0 max 9.1 6 0 1 | 1.05 Q-NSGA-II lo med 0.0 min 0.0 max 0.0 0 8 0 | 
+1.5 LS+arrondi all med -3.1 min -42.0 max 0.0 10 5 0 | 1.5 LS+arrondi hi med -25.6 min -42.0 max -3.1 7 0 0 | 1.5 LS+arrondi lo med 0.0 min -3.1 max 0.0 3 5 0 | 
+1.5 Skaf-Boyd all med -1.6 min -40.8 max 0.0 9 6 0 | 1.5 Skaf-Boyd hi med -16.5 min -40.8 max -1.6 7 0 0 | 1.5 Skaf-Boyd lo med 0.0 min -2.1 max 0.0 2 6 0 | 
+1.5 FR all med -2.1 min -41.2 max 0.0 9 6 0 | 1.5 FR hi med -21.2 min -41.2 max -3.1 7 0 0 | 1.5 FR lo med 0.0 min -2.1 max 0.0 2 6 0 | 
+1.5 Q-NSGA-II all med 0.0 min -36.0 max 0.0 6 9 0 | 1.5 Q-NSGA-II hi med -10.8 min -36.0 max 0.0 5 2 0 | 1.5 Q-NSGA-II lo med 0.0 min -0.3 max 0.0 1 7 0 | 
+2 LS+arrondi all med -8.6 min -42.2 max 0.0 13 2 0 | 2 LS+arrondi hi med -30.3 min -42.2 max -5.7 7 0 0 | 2 LS+arrondi lo med -4.8 min -19.2 max 0.0 6 2 0 | 
+2 Skaf-Boyd all med -4.5 min -39.7 max 0.0 11 4 0 | 2 Skaf-Boyd hi med -18.1 min -39.7 max 0.0 6 1 0 | 2 Skaf-Boyd lo med -1.4 min -8.6 max 0.0 5 3 0 | 
+2 FR all med -4.5 min -42.5 max 0.0 11 4 0 | 2 FR hi med -22.5 min -42.5 max -4.4 7 0 0 | 2 FR lo med -1.0 min -4.9 max 0.0 4 4 0 | 
+2 Q-NSGA-II all med 0.0 min -34.2 max 1.8 5 9 1 | 2 Q-NSGA-II hi med -12.2 min -34.2 max 0.0 5 2 0 | 2 Q-NSGA-II lo med 0.0 min 0.0 max 1.8 0 7 1 | 
+B1 1.0000000000000002 490.0 [(np.float64(212.0), 30), (np.float64(212.0), 30), (np.float64(212.0), 30), (np.float64(232.0), 30), (np.float64(212.0), 30), (np.float64(212.0), 30)]
+B3 1.0000000000000002 854.0 [(np.float64(396.0), 30), (np.float64(422.0), 30), (np.float64(369.0), 30), (np.float64(417.0), 30), (np.float64(369.0), 30), (np.float64(369.0), 30)]
+B8 1.0 604.0 [(np.float64(429.0), 30), (np.float64(429.0), 30), (np.float64(429.0), 30), (np.float64(519.0), 22), (np.float64(429.0), 30), (np.float64(429.0), 30)]
+B9 1.0000000000018807 675.0 [(np.float64(509.0), 30), (np.float64(539.0), 30), (np.float64(509.0), 30), (np.float64(551.0), 26), (np.float64(509.0), 30), (np.float64(509.0), 30)]
+B11 140.42075666344675 4504.0 [(np.float64(1374.0), 30), (np.float64(1602.0), 30), (np.float64(1416.0), 30), (np.float64(3937.0), 19), (np.float64(906.0), 30), (np.float64(982.0), 30)]
+B15 45.707349145207125 3791.0 [(np.float64(1768.0), 30), (np.float64(1768.0), 30), (np.float64(1463.0), 30), (np.float64(inf), 15), (np.float64(1414.5), 30), (np.float64(1053.0), 30)]
+B1 & 0.712 & 0.712 & 0.712 & 212 & 212 & 212 & 131 & 131 & 131\\
+B2 & 0.542 & 0.542 & 0.542 & 656 & 656 & 656 & 555 & 555 & 555\\
+B3 & 0.769 & 0.769 & 0.769 & 369 & 369 & 369 & 232 & 232 & 232\\
+B4 & 0.434 & 0.434 & 0.434 & 733 & 733 & 733 & 623 & 623 & 623\\
+B5 & 0.620 & 0.612 & 0.622 & 1086 & 1086 & 1086 & 915 & 938 & 915\\
+B6 & 0.567 & 0.551 & 0.567 & 1271 & 1322 & 1271 & 1010 & 1010 & 1010\\
+B7 & 0.617 & 0.602 & 0.616 & 1549 & 1683 & 1550 & 1143 & 1143 & 1143\\
+B8 & 0.467 & 0.467 & 0.467 & 429 & 429 & 429 & 363 & 363 & 363\\
+B9 & 0.433 & 0.433 & 0.433 & 509 & 509 & 509 & 423 & 423 & 423\\
+B10 & 0.511 & 0.464 & 0.511 & 522 & 522 & 522 & 423 & 423 & 423\\
+B11 & 0.735 & 0.695 & 0.735 & 1644 & 1857 & 1644 & 1388 & 1695 & 1388\\
+B12 & 0.544 & 0.488 & 0.543 & 1650 & 1789 & 1650 & 1339 & 1453 & 1339\\
+B13 & 0.638 & 0.604 & 0.638 & 1661 & 1769 & 1661 & 1224 & 1336 & 1224\\
+B14 & 0.613 & 0.587 & 0.611 & 2131 & 2251 & 2273 & 1738 & 1865 & 1758\\
+B15 & 0.685 & 0.681 & 0.686 & 2570 & 2570 & 2267 & 1280 & 1280 & 1280\\
+
+sans compensation 1.05 all surcoût méd 0.0 max 13.0 min 0.0 6 0
+sans compensation 1.05 hi surcoût méd 6.5 max 13.0 min 0.0 6 0
+sans compensation 1.5 all surcoût méd 0.0 max 19.8 min 0.0 6 0
+sans compensation 1.5 hi surcoût méd 5.4 max 19.8 min 0.0 5 0
+sans compensation 2 all surcoût méd 0.0 max 22.1 min 0.0 5 0
+sans compensation 2 hi surcoût méd 7.3 max 22.1 min 0.0 4 0
+sans compensation HV sig 13 inverse []
+sans élagage 1.05 all surcoût méd 0.0 max 6.7 min -11.8 2 1
+sans élagage 1.05 hi surcoût méd 0.0 max 6.7 min -11.8 2 1
+sans élagage 1.5 all surcoût méd 0.0 max 4.5 min -0.2 1 1
+sans élagage 1.5 hi surcoût méd 0.0 max 4.5 min -0.2 1 1
+sans élagage 2 all surcoût méd 0.0 max 1.1 min 0.0 1 0
+sans élagage 2 hi surcoût méd 0.0 max 1.1 min 0.0 1 0
+sans élagage HV sig 2 inverse ['B5', 'B15']
+B1 5.050e-02; B2 1.791e-05; B3 3.491e-03; B4 1.047e-05; B5 6.664e-05; B6 1.619e-05; B7 1.465e-05; B8 8.799e-05; B9 4.587e-05; B10 2.718e-04; B11 5.358e-05; B12 9.738e-06; B13 2.264e-04; B14 1.076e-05; B15 3.675e-05; 
+[('B1', np.float64(1.1797087364248501e-13), np.float64(0.0)), ('B2', np.float64(0.058903793231952765), np.float64(1.0)), ('B3', np.float64(4.443965453265344e-12), np.float64(-1.0)), ('B4', np.float64(4.127587071640443e-08), np.float64(1.0)), ('B5', np.float64(4.630110317317258e-12), np.float64(1.0)), ('B6', np.float64(5.035064271013511e-12), np.float64(1.0)), ('B7', np.float64(8.31653936109608e-11), np.float64(1.0)), ('B8', np.float64(0.01799380575238475), np.float64(-1.0)), ('B9', 1, np.float64(0.0)), ('B10', np.float64(4.655663467134138e-06), np.float64(1.0)), ('B11', np.float64(3.4405020062630966e-12), np.float64(1.0)), ('B12', np.float64(3.212314333043818e-11), np.float64(1.0)), ('B13', np.float64(1.5200878293056915e-10), np.float64(1.0)), ('B14', np.float64(4.9569895436165403e-11), np.float64(1.0)), ('B15', np.float64(1.1596277968189524e-10), np.float64(1.0))]
+wilcoxon systèmes PSO+BWO 6.103515625e-05 15
+wilcoxon systèmes LS+arrondi 6.103515625e-05 15
+wilcoxon systèmes Skaf-Boyd 6.103515625e-05 15
+wilcoxon systèmes FR 6.103515625e-05 15
+wilcoxon systèmes NSGA-II 6.103515625e-05 15
+wilcoxon systèmes Deb_5_100_1 6.103515625e-05 15
+wilcoxon systèmes Q-NSGA-II 0.004649433819808542 11

@@ -1,0 +1,195 @@
+
+== 1.05*J_best
+B1  PSO+BWO     f000 coût=490 LUT csd=164 Fmax 20ns=90.13 Pdyn=3 Ptot=71 FF=32
+B1  LS+rounding f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B1  Q-NSGA-II   f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B1  DCR         f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B2  PSO+BWO     f004 coût=1054 LUT csd=301 Fmax 20ns=73.93 Pdyn=5 Ptot=74 FF=64
+B2  LS+rounding f005 coût=700 LUT csd=213 Fmax 20ns=75.41 Pdyn=4 Ptot=73 FF=62
+B2  Q-NSGA-II   f006 coût=656 LUT csd=197 Fmax 20ns=83.76 Pdyn=4 Ptot=72 FF=62
+B2  DCR         f006 coût=656 LUT csd=197 Fmax 20ns=83.76 Pdyn=4 Ptot=72 FF=62
+B3  PSO+BWO     f011 coût=854 LUT csd=277 Fmax 20ns=80.12 Pdyn=5 Ptot=74 FF=64 DSP=4 LUT dsp=62
+B3  LS+rounding f014 coût=396 LUT csd=121 LUT const=145 LUT 5ns=149 Fmax 5ns=135.52 Fmax 20ns=100.27 Pdyn=3 Ptot=71 FF=52 DSP=0 LUT dsp=145
+B3  Q-NSGA-II   f015 coût=369 LUT csd=114 LUT const=115 LUT 5ns=129 Fmax 5ns=127.84 Fmax 20ns=99.48 Pdyn=2 Ptot=70 FF=52 DSP=1 LUT dsp=75
+B3  DCR         f015 coût=369 LUT csd=114 LUT const=115 LUT 5ns=129 Fmax 5ns=127.84 Fmax 20ns=99.48 Pdyn=2 Ptot=70 FF=52 DSP=1 LUT dsp=75
+B4  PSO+BWO     f016 coût=967 LUT csd=310 Fmax 20ns=69.85 Pdyn=6 Ptot=74 FF=87
+B4  LS+rounding f017 coût=762 LUT csd=219 Fmax 20ns=80.37 Pdyn=4 Ptot=73 FF=78
+B4  Q-NSGA-II   f018 coût=733 LUT csd=203 Fmax 20ns=78.88 Pdyn=4 Ptot=73 FF=78
+B4  DCR         f018 coût=733 LUT csd=203 Fmax 20ns=78.88 Pdyn=4 Ptot=73 FF=78
+B5  PSO+BWO     f023 coût=1910 LUT csd=480 Fmax 20ns=67.99 Pdyn=9 Ptot=78 FF=120
+B5  LS+rounding f024 coût=1176 LUT csd=311 Fmax 20ns=76.65 Pdyn=6 Ptot=75 FF=116
+B5  Q-NSGA-II   f025 coût=1086 LUT csd=296 Fmax 20ns=77.11 Pdyn=6 Ptot=75 FF=116
+B5  DCR         f025 coût=1086 LUT csd=296 Fmax 20ns=77.11 Pdyn=6 Ptot=75 FF=116
+B6  LS+rounding f040 coût=1637 LUT csd=401 Fmax 20ns=77.71 Pdyn=7 Ptot=76 FF=121
+B6  Q-NSGA-II   f041 coût=1322 LUT csd=319 Fmax 20ns=80.5 Pdyn=6 Ptot=74 FF=121
+B6  DCR         f042 coût=1271 LUT csd=301 Fmax 20ns=80.35 Pdyn=6 Ptot=74 FF=121
+B7  LS+rounding f052 coût=2126 LUT csd=513 LUT const=669 LUT 5ns=615 Fmax 5ns=89.89 Fmax 20ns=70.97 Pdyn=9 Ptot=77 FF=154 DSP=10 LUT dsp=152
+B7  Q-NSGA-II   f053 coût=1830 LUT csd=445 LUT const=569 LUT 5ns=521 Fmax 5ns=88.84 Fmax 20ns=72.21 Pdyn=8 Ptot=76 FF=154 DSP=8 LUT dsp=203
+B7  DCR         f054 coût=1549 LUT csd=337 LUT const=424 LUT 5ns=413 Fmax 5ns=95.85 Fmax 20ns=77.53 Pdyn=6 Ptot=75 FF=135 DSP=10 LUT dsp=72
+B8  PSO+BWO     f055 coût=604 LUT csd=184 Fmax 20ns=85.93 Pdyn=4 Ptot=72 FF=50
+B8  LS+rounding f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B8  Q-NSGA-II   f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B8  DCR         f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B9  PSO+BWO     f058 coût=675 LUT csd=225 Fmax 20ns=75.53 Pdyn=5 Ptot=73 FF=80
+B9  LS+rounding f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B9  Q-NSGA-II   f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B9  DCR         f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B10 PSO+BWO     f063 coût=737 LUT csd=255 Fmax 20ns=84.47 Pdyn=5 Ptot=73 FF=57
+B10 LS+rounding f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B10 Q-NSGA-II   f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B10 DCR         f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B11 LS+rounding f075 coût=1974 LUT csd=556 LUT const=582 LUT 5ns=634 Fmax 5ns=89 Fmax 20ns=74.1 Pdyn=10 Ptot=79 FF=226 DSP=6 LUT dsp=92
+B11 Q-NSGA-II   f076 coût=1840 LUT csd=436 LUT const=538 LUT 5ns=548 Fmax 5ns=82.57 Fmax 20ns=69.41 Pdyn=10 Ptot=79 FF=226 DSP=6 LUT dsp=92
+B11 DCR         f077 coût=1644 LUT csd=344 LUT const=444 LUT 5ns=399 Fmax 5ns=90.39 Fmax 20ns=74.44 Pdyn=8 Ptot=76 FF=226 DSP=8 LUT dsp=57
+B12 LS+rounding f084 coût=2123 LUT csd=446 LUT const=659 LUT 5ns=515 Fmax 5ns=86.18 Fmax 20ns=73.19 Pdyn=9 Ptot=77 FF=153 DSP=10 LUT dsp=157
+B12 Q-NSGA-II   f085 coût=1789 LUT csd=368 LUT const=536 LUT 5ns=432 Fmax 5ns=93.25 Fmax 20ns=74.76 Pdyn=7 Ptot=76 FF=153 DSP=8 LUT dsp=208
+B12 DCR         f086 coût=1650 LUT csd=340 LUT const=448 LUT 5ns=393 Fmax 5ns=91.63 Fmax 20ns=73.38 Pdyn=7 Ptot=75 FF=153 DSP=6 LUT dsp=208
+B13 LS+rounding f095 coût=2099 LUT csd=515 LUT const=704 LUT 5ns=584 Fmax 5ns=80.6 Fmax 20ns=72.84 Pdyn=10 Ptot=78 FF=165 DSP=9 LUT dsp=135
+B13 Q-NSGA-II   f096 coût=1709 LUT csd=400 LUT const=466 LUT 5ns=466 Fmax 5ns=87.8 Fmax 20ns=72.92 Pdyn=7 Ptot=76 FF=165 DSP=4 LUT dsp=253
+B13 DCR         f097 coût=1661 LUT csd=372 LUT const=427 LUT 5ns=437 Fmax 5ns=88.82 Fmax 20ns=69.63 Pdyn=7 Ptot=76 FF=165 DSP=4 LUT dsp=253
+B14 LS+rounding f107 coût=2972 LUT csd=647 LUT const=907 LUT 5ns=741 Fmax 5ns=75.11 Fmax 20ns=65.54 Pdyn=13 Ptot=82 FF=209 DSP=12 LUT dsp=260
+B14 Q-NSGA-II   f108 coût=2662 LUT csd=623 LUT const=809 LUT 5ns=717 Fmax 5ns=77.85 Fmax 20ns=63.44 Pdyn=12 Ptot=81 FF=209 DSP=19 LUT dsp=121
+B14 DCR         f109 coût=2131 LUT csd=394 LUT const=478 LUT 5ns=457 Fmax 5ns=89.41 Fmax 20ns=71.39 Pdyn=7 Ptot=76 FF=164 DSP=13 LUT dsp=93
+B15 LS+rounding f116 coût=2570 LUT csd=631 LUT const=976 LUT 5ns=755 Fmax 5ns=84.04 Fmax 20ns=69.59 Pdyn=12 Ptot=80 FF=210 DSP=12 LUT dsp=263
+B15 Q-NSGA-II   f117 coût=2355 LUT csd=603 LUT const=897 LUT 5ns=763 Fmax 5ns=79.43 Fmax 20ns=65.75 Pdyn=12 Ptot=80 FF=209 DSP=10 LUT dsp=314
+B15 DCR         f118 coût=2570 LUT csd=624 LUT const=905 LUT 5ns=757 Fmax 5ns=83.95 Fmax 20ns=67.52 Pdyn=12 Ptot=80 FF=210 DSP=12 LUT dsp=265
+C18 LS+rounding f127 coût=3875 LUT csd=868 LUT const=1224 LUT 5ns=1080 Fmax 5ns=72.07 Fmax 20ns=60.59 Pdyn=19 Ptot=87 FF=238 DSP=11 LUT dsp=347
+C18 Q-NSGA-II   f128 coût=3359 LUT csd=719 LUT const=1076 LUT 5ns=864 Fmax 5ns=67.27 Fmax 20ns=55.61 Pdyn=17 Ptot=85 FF=238 DSP=10 LUT dsp=305
+C18 DCR         f129 coût=2819 LUT csd=633 LUT const=750 LUT 5ns=746 Fmax 5ns=68.26 Fmax 20ns=55.38 Pdyn=15 Ptot=83 FF=238 DSP=5 LUT dsp=375
+C23 LS+rounding f138 coût=3423 LUT csd=799 LUT const=1221 LUT 5ns=936 Fmax 5ns=72.19 Fmax 20ns=63.12 Pdyn=14 Ptot=83 FF=223 DSP=21 LUT dsp=62
+C23 Q-NSGA-II   f139 coût=2978 LUT csd=723 LUT const=1056 LUT 5ns=830 Fmax 5ns=74.76 Fmax 20ns=64.87 Pdyn=12 Ptot=81 FF=223 DSP=19 LUT dsp=120
+C23 DCR         f140 coût=2492 LUT csd=598 LUT const=705 LUT 5ns=705 Fmax 5ns=72.96 Fmax 20ns=59.86 Pdyn=12 Ptot=80 FF=223 DSP=15 LUT dsp=103
+C51 LS+rounding f148 coût=3405 LUT csd=772 LUT const=1137 LUT 5ns=921 Fmax 5ns=76.13 Fmax 20ns=60.43 Pdyn=15 Ptot=84 FF=200 DSP=13 LUT dsp=168
+C51 Q-NSGA-II   f149 coût=2854 LUT csd=605 LUT const=879 LUT 5ns=729 Fmax 5ns=70.12 Fmax 20ns=55.12 Pdyn=14 Ptot=82 FF=200 DSP=9 LUT dsp=253
+C51 DCR         f150 coût=2570 LUT csd=507 LUT const=637 LUT 5ns=610 Fmax 5ns=80.79 Fmax 20ns=66.26 Pdyn=11 Ptot=80 FF=200 DSP=8 LUT dsp=248
+
+== 1.05*J_PSO
+B1  PSO+BWO     f000 coût=490 LUT csd=164 Fmax 20ns=90.13 Pdyn=3 Ptot=71 FF=32
+B1  LS+rounding f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B1  Q-NSGA-II   f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B1  DCR         f003 coût=212 LUT csd=61 Fmax 20ns=119.73 Pdyn=1 Ptot=70 FF=31
+B2  PSO+BWO     f004 coût=1054 LUT csd=301 Fmax 20ns=73.93 Pdyn=5 Ptot=74 FF=64
+B2  LS+rounding f005 coût=700 LUT csd=213 Fmax 20ns=75.41 Pdyn=4 Ptot=73 FF=62
+B2  Q-NSGA-II   f006 coût=656 LUT csd=197 Fmax 20ns=83.76 Pdyn=4 Ptot=72 FF=62
+B2  DCR         f006 coût=656 LUT csd=197 Fmax 20ns=83.76 Pdyn=4 Ptot=72 FF=62
+B3  PSO+BWO     f011 coût=854 LUT csd=277 Fmax 20ns=80.12 Pdyn=5 Ptot=74 FF=64 DSP=4 LUT dsp=62
+B3  LS+rounding f014 coût=396 LUT csd=121 LUT const=145 LUT 5ns=149 Fmax 5ns=135.52 Fmax 20ns=100.27 Pdyn=3 Ptot=71 FF=52 DSP=0 LUT dsp=145
+B3  Q-NSGA-II   f015 coût=369 LUT csd=114 LUT const=115 LUT 5ns=129 Fmax 5ns=127.84 Fmax 20ns=99.48 Pdyn=2 Ptot=70 FF=52 DSP=1 LUT dsp=75
+B3  DCR         f015 coût=369 LUT csd=114 LUT const=115 LUT 5ns=129 Fmax 5ns=127.84 Fmax 20ns=99.48 Pdyn=2 Ptot=70 FF=52 DSP=1 LUT dsp=75
+B4  PSO+BWO     f016 coût=967 LUT csd=310 Fmax 20ns=69.85 Pdyn=6 Ptot=74 FF=87
+B4  LS+rounding f017 coût=762 LUT csd=219 Fmax 20ns=80.37 Pdyn=4 Ptot=73 FF=78
+B4  Q-NSGA-II   f018 coût=733 LUT csd=203 Fmax 20ns=78.88 Pdyn=4 Ptot=73 FF=78
+B4  DCR         f018 coût=733 LUT csd=203 Fmax 20ns=78.88 Pdyn=4 Ptot=73 FF=78
+B5  PSO+BWO     f023 coût=1910 LUT csd=480 Fmax 20ns=67.99 Pdyn=9 Ptot=78 FF=120
+B5  LS+rounding f024 coût=1176 LUT csd=311 Fmax 20ns=76.65 Pdyn=6 Ptot=75 FF=116
+B5  Q-NSGA-II   f025 coût=1086 LUT csd=296 Fmax 20ns=77.11 Pdyn=6 Ptot=75 FF=116
+B5  DCR         f025 coût=1086 LUT csd=296 Fmax 20ns=77.11 Pdyn=6 Ptot=75 FF=116
+B6  PSO+BWO     f031 coût=2033 LUT csd=560 Fmax 20ns=71.41 Pdyn=10 Ptot=79 FF=135
+B6  LS+rounding f032 coût=1040 LUT csd=256 Fmax 20ns=78.53 Pdyn=5 Ptot=73 FF=121
+B6  Q-NSGA-II   f033 coût=881 LUT csd=245 Fmax 20ns=90.06 Pdyn=4 Ptot=73 FF=107
+B6  DCR         f034 coût=855 LUT csd=238 Fmax 20ns=95.41 Pdyn=4 Ptot=72 FF=107
+B7  PSO+BWO     f043 coût=2626 LUT csd=561 Fmax 20ns=69.28 Pdyn=10 Ptot=79 FF=170 DSP=10 LUT dsp=183
+B7  LS+rounding f044 coût=1666 LUT csd=370 Fmax 20ns=76.91 Pdyn=7 Ptot=75 FF=154 DSP=7 LUT dsp=207
+B7  Q-NSGA-II   f045 coût=1206 LUT csd=275 Fmax 20ns=80.89 Pdyn=5 Ptot=73 FF=140 DSP=3 LUT dsp=215
+B7  DCR         f046 coût=1074 LUT csd=213 Fmax 20ns=76.37 Pdyn=4 Ptot=73 FF=121 DSP=5 LUT dsp=135
+B8  PSO+BWO     f055 coût=604 LUT csd=184 Fmax 20ns=85.93 Pdyn=4 Ptot=72 FF=50
+B8  LS+rounding f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B8  Q-NSGA-II   f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B8  DCR         f057 coût=429 LUT csd=113 Fmax 20ns=83.65 Pdyn=3 Ptot=71 FF=46
+B9  PSO+BWO     f058 coût=675 LUT csd=225 Fmax 20ns=75.53 Pdyn=5 Ptot=73 FF=80
+B9  LS+rounding f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B9  Q-NSGA-II   f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B9  DCR         f060 coût=509 LUT csd=143 Fmax 20ns=84.2 Pdyn=3 Ptot=72 FF=67
+B10 PSO+BWO     f063 coût=737 LUT csd=255 Fmax 20ns=84.47 Pdyn=5 Ptot=73 FF=57
+B10 LS+rounding f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B10 Q-NSGA-II   f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B10 DCR         f064 coût=522 LUT csd=131 Fmax 20ns=82.64 Pdyn=3 Ptot=72 FF=54
+B11 PSO+BWO     f069 coût=4418 LUT csd=1118 Fmax 20ns=59.88 Pdyn=22 Ptot=90 FF=239 DSP=13 LUT dsp=189
+B11 LS+rounding f071 coût=1374 LUT csd=232 Fmax 20ns=86.07 Pdyn=6 Ptot=74 FF=219 DSP=6 LUT dsp=79
+B11 Q-NSGA-II   f072 coût=906 LUT csd=92 Fmax 20ns=122.19 Pdyn=2 Ptot=71 FF=143 DSP=0 LUT dsp=104
+B11 DCR         f073 coût=982 LUT csd=127 Fmax 20ns=101.07 Pdyn=3 Ptot=71 FF=181 DSP=0 LUT dsp=135
+B12 PSO+BWO     f078 coût=2553 LUT csd=496 Fmax 20ns=70.8 Pdyn=9 Ptot=77 FF=165 DSP=10 LUT dsp=166
+B12 LS+rounding f079 coût=1208 LUT csd=224 Fmax 20ns=84.5 Pdyn=5 Ptot=73 FF=153 DSP=6 LUT dsp=91
+B12 Q-NSGA-II   f079 coût=1208 LUT csd=224 Fmax 20ns=84.5 Pdyn=5 Ptot=73 FF=153 DSP=6 LUT dsp=91
+B12 DCR         f080 coût=970 LUT csd=147 Fmax 20ns=93.13 Pdyn=3 Ptot=71 FF=120 DSP=5 LUT dsp=61
+B13 PSO+BWO     f087 coût=2872 LUT csd=647 Fmax 20ns=68.76 Pdyn=12 Ptot=80 FF=175 DSP=11 LUT dsp=146
+B13 LS+rounding f088 coût=1569 LUT csd=403 Fmax 20ns=93.46 Pdyn=7 Ptot=76 FF=159 DSP=5 LUT dsp=196
+B13 Q-NSGA-II   f089 coût=1219 LUT csd=256 Fmax 20ns=89.57 Pdyn=5 Ptot=74 FF=165 DSP=1 LUT dsp=235
+B13 DCR         f090 coût=1014 LUT csd=208 Fmax 20ns=92.17 Pdyn=4 Ptot=72 FF=144 DSP=0 LUT dsp=215
+B14 PSO+BWO     f098 coût=3759 LUT csd=868 Fmax 20ns=62.76 Pdyn=17 Ptot=85 FF=225 DSP=14 LUT dsp=191
+B14 LS+rounding f099 coût=2278 LUT csd=393 Fmax 20ns=68.17 Pdyn=9 Ptot=78 FF=209 DSP=7 LUT dsp=285
+B14 Q-NSGA-II   f100 coût=1609 LUT csd=269 Fmax 20ns=70.42 Pdyn=6 Ptot=74 FF=188 DSP=1 LUT dsp=278
+B14 DCR         f101 coût=1366 LUT csd=194 Fmax 20ns=90.64 Pdyn=4 Ptot=72 FF=164 DSP=6 LUT dsp=60
+B15 PSO+BWO     f110 coût=3707 LUT csd=815 Fmax 20ns=60.2 Pdyn=16 Ptot=85 FF=232 DSP=15 LUT dsp=172
+B15 LS+rounding f112 coût=1768 LUT csd=413 Fmax 20ns=74.36 Pdyn=8 Ptot=76 FF=210 DSP=4 LUT dsp=392
+B15 Q-NSGA-II   f113 coût=1413 LUT csd=307 Fmax 20ns=88.4 Pdyn=5 Ptot=74 FF=179 DSP=7 LUT dsp=203
+B15 DCR         f114 coût=1053 LUT csd=115 Fmax 20ns=100.05 Pdyn=3 Ptot=71 FF=154 DSP=0 LUT dsp=127
+C18 PSO+BWO     f119 coût=3941 LUT csd=904 Fmax 20ns=61.36 Pdyn=17 Ptot=85 FF=240 DSP=22 LUT dsp=22
+C18 LS+rounding f120 coût=2669 LUT csd=533 Fmax 20ns=64.64 Pdyn=12 Ptot=80 FF=238 DSP=5 LUT dsp=390
+C18 Q-NSGA-II   f121 coût=1473 LUT csd=267 Fmax 20ns=85.61 Pdyn=6 Ptot=74 FF=193 DSP=0 LUT dsp=295
+C18 DCR         f122 coût=1564 LUT csd=285 Fmax 20ns=99.39 Pdyn=6 Ptot=75 FF=174 DSP=4 LUT dsp=178
+C23 PSO+BWO     f130 coût=4072 LUT csd=895 Fmax 20ns=61.09 Pdyn=16 Ptot=85 FF=225 DSP=15 LUT dsp=173
+C23 LS+rounding f131 coût=2230 LUT csd=570 Fmax 20ns=78.45 Pdyn=9 Ptot=77 FF=231 DSP=14 LUT dsp=174
+C23 Q-NSGA-II   f132 coût=1594 LUT csd=340 Fmax 20ns=76.45 Pdyn=6 Ptot=74 FF=184 DSP=2 LUT dsp=321
+C23 DCR         f133 coût=1418 LUT csd=217 Fmax 20ns=91.95 Pdyn=4 Ptot=73 FF=146 DSP=1 LUT dsp=209
+C51 PSO+BWO     f141 coût=3444 LUT csd=803 Fmax 20ns=64.6 Pdyn=15 Ptot=83 FF=201 DSP=13 LUT dsp=159
+C51 LS+rounding f142 coût=2341 LUT csd=413 Fmax 20ns=62.03 Pdyn=9 Ptot=78 FF=207 DSP=6 LUT dsp=300
+C51 Q-NSGA-II   f143 coût=1473 LUT csd=301 Fmax 20ns=89.15 Pdyn=6 Ptot=75 FF=180 DSP=0 LUT dsp=314
+C51 DCR         f144 coût=1508 LUT csd=255 Fmax 20ns=67.63 Pdyn=5 Ptot=74 FF=162 DSP=7 LUT dsp=79
+J_best DCR/ PSO+BWO B1-B15 | coût -33%(n8, +8/=0) LUT csd -38%(n8, +8/=0) Fmax 20ns +13%(n8, +6/=0) Pdyn -37%(n8, +8/=0) Ptot -1%(n8, +8/=0) FF -7%(n8, +8/=0) DSP -75%(n1, +1/=0) LUT dsp +21%(n1, +0/=0)
+J_best DCR/ PSO+BWO B1-5,8-10 | coût -33%(n8, +8/=0) LUT csd -38%(n8, +8/=0) Fmax 20ns +13%(n8, +6/=0) Pdyn -37%(n8, +8/=0) Ptot -1%(n8, +8/=0) FF -7%(n8, +8/=0) DSP -75%(n1, +1/=0) LUT dsp +21%(n1, +0/=0)
+J_best DCR/ PSO+BWO table10 | coût -57%(n1, +1/=0) LUT csd -59%(n1, +1/=0) Fmax 20ns +24%(n1, +1/=0) Pdyn -60%(n1, +1/=0) Ptot -5%(n1, +1/=0) FF -19%(n1, +1/=0) DSP -75%(n1, +1/=0) LUT dsp +21%(n1, +0/=0)
+J_best DCR/ NSGA-II (standard) B1-B15 | coût -10%(n4, +4/=0) LUT csd -11%(n4, +3/=0) Fmax 20ns -4%(n4, +1/=0) Pdyn +0%(n4, +1/=3) Ptot +0%(n4, +1/=3) FF -6%(n4, +4/=0) DSP +0%(n1, +0/=1) LUT dsp -31%(n1, +1/=0)
+J_best DCR/ NSGA-II (standard) B1-5,8-10 | coût -10%(n4, +4/=0) LUT csd -11%(n4, +3/=0) Fmax 20ns -4%(n4, +1/=0) Pdyn +0%(n4, +1/=3) Ptot +0%(n4, +1/=3) FF -6%(n4, +4/=0) DSP +0%(n1, +0/=1) LUT dsp -31%(n1, +1/=0)
+J_best DCR/ NSGA-II (standard) table10 | coût -11%(n1, +1/=0) LUT csd +12%(n1, +0/=0) Fmax 20ns +2%(n1, +1/=0) Pdyn +0%(n1, +0/=1) Ptot +0%(n1, +0/=1) FF -4%(n1, +1/=0) DSP +0%(n1, +0/=1) LUT dsp -31%(n1, +1/=0)
+J_best DCR/ LS+rounding B1-B15 | coût -7%(n15, +10/=5) LUT csd -7%(n15, +11/=4) LUT const -32%(n7, +7/=0) LUT 5ns -25%(n7, +6/=0) Fmax 5ns +6%(n7, +5/=0) Fmax 20ns +0%(n15, +7/=4) Pdyn +0%(n15, +7/=8) Ptot -1%(n15, +8/=7) FF +0%(n15, +2/=13) DSP +0%(n6, +2/=2) LUT dsp -38%(n7, +4/=0)
+J_best DCR/ LS+rounding B1-5,8-10 | coût -2%(n8, +4/=4) LUT csd -2%(n8, +4/=4) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +0%(n8, +2/=4) Pdyn +0%(n8, +1/=7) Ptot +0%(n8, +2/=6) FF +0%(n8, +0/=8) LUT dsp -48%(n1, +1/=0)
+J_best DCR/ LS+rounding B ordres5-8 | coût -22%(n7, +6/=1) LUT csd -28%(n7, +7/=0) LUT const -34%(n6, +6/=0) LUT 5ns -29%(n6, +5/=0) Fmax 5ns +6%(n6, +5/=0) Fmax 20ns +0%(n7, +5/=0) Pdyn -22%(n7, +6/=1) Ptot -3%(n7, +6/=1) FF +0%(n7, +2/=5) DSP +0%(n6, +2/=2) LUT dsp -19%(n6, +3/=0)
+J_best DCR/ LS+rounding C | coût -27%(n3, +3/=0) LUT csd -27%(n3, +3/=0) LUT const -42%(n3, +3/=0) LUT 5ns -31%(n3, +3/=0) Fmax 5ns +1%(n3, +2/=0) Fmax 20ns -5%(n3, +1/=0) Pdyn -21%(n3, +3/=0) Ptot -5%(n3, +3/=0) FF +0%(n3, +0/=3) DSP -38%(n3, +3/=0) LUT dsp +48%(n3, +0/=0)
+J_best DCR/ LS+rounding table10 | coût -23%(n10, +9/=1) LUT csd -27%(n10, +10/=0) LUT const -38%(n10, +10/=0) LUT 5ns -28%(n10, +9/=0) Fmax 5ns +4%(n10, +7/=0) Fmax 20ns -0%(n10, +5/=0) Pdyn -24%(n10, +9/=1) Ptot -3%(n10, +9/=1) FF +0%(n10, +2/=8) DSP -29%(n9, +5/=2) LUT dsp +4%(n10, +4/=0)
+J_best DCR/ Q-NSGA-II B1-B15 | coût +0%(n15, +6/=8) LUT csd +0%(n15, +6/=8) LUT const -16%(n7, +5/=1) LUT 5ns -9%(n7, +6/=1) Fmax 5ns +6%(n7, +5/=1) Fmax 20ns +0%(n15, +4/=8) Pdyn +0%(n15, +3/=12) Ptot +0%(n15, +4/=11) FF +0%(n15, +2/=12) DSP +0%(n7, +2/=2) LUT dsp -16%(n7, +4/=3)
+J_best DCR/ Q-NSGA-II B1-5,8-10 | coût +0%(n8, +0/=8) LUT csd +0%(n8, +0/=8) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +0%(n8, +0/=8) Pdyn +0%(n8, +0/=8) Ptot +0%(n8, +0/=8) FF +0%(n8, +0/=8) DSP +0%(n1, +0/=1) LUT dsp +0%(n1, +0/=1)
+J_best DCR/ Q-NSGA-II B ordres5-8 | coût -8%(n7, +6/=0) LUT csd -8%(n7, +6/=0) LUT const -17%(n6, +5/=0) LUT 5ns -15%(n6, +6/=0) Fmax 5ns +7%(n6, +5/=0) Fmax 20ns +3%(n7, +4/=0) Pdyn +0%(n7, +3/=4) Ptot -1%(n7, +4/=3) FF +0%(n7, +2/=4) DSP +10%(n6, +2/=1) LUT dsp -19%(n6, +4/=2)
+J_best DCR/ Q-NSGA-II C | coût -16%(n3, +3/=0) LUT csd -16%(n3, +3/=0) LUT const -30%(n3, +3/=0) LUT 5ns -15%(n3, +3/=0) Fmax 5ns +1%(n3, +2/=0) Fmax 20ns -0%(n3, +1/=0) Pdyn -12%(n3, +2/=1) Ptot -2%(n3, +3/=0) FF +0%(n3, +0/=3) DSP -21%(n3, +3/=0) LUT dsp -2%(n3, +2/=0)
+J_best DCR/ Q-NSGA-II table10 | coût -10%(n10, +8/=1) LUT csd -14%(n10, +8/=1) LUT const -21%(n10, +8/=1) LUT 5ns -14%(n10, +9/=1) Fmax 5ns +4%(n10, +7/=1) Fmax 20ns +1%(n10, +5/=1) Pdyn -6%(n10, +5/=5) Ptot -1%(n10, +7/=3) FF +0%(n10, +2/=7) DSP -6%(n10, +5/=2) LUT dsp -8%(n10, +6/=3)
+J_PSO DCR/ PSO+BWO B1-B15 | coût -57%(n15, +15/=0) LUT csd -59%(n15, +15/=0) Fmax 20ns +24%(n15, +13/=0) Pdyn -60%(n15, +15/=0) Ptot -5%(n15, +15/=0) FF -18%(n15, +15/=0) DSP -75%(n7, +7/=0) LUT dsp -26%(n7, +5/=0)
+J_PSO DCR/ PSO+BWO B1-5,8-10 | coût -33%(n8, +8/=0) LUT csd -38%(n8, +8/=0) Fmax 20ns +13%(n8, +6/=0) Pdyn -37%(n8, +8/=0) Ptot -1%(n8, +8/=0) FF -7%(n8, +8/=0) DSP -75%(n1, +1/=0) LUT dsp +21%(n1, +0/=0)
+J_PSO DCR/ PSO+BWO B ordres5-8 | coût -64%(n7, +7/=0) LUT csd -70%(n7, +7/=0) Fmax 20ns +34%(n7, +7/=0) Pdyn -67%(n7, +7/=0) Ptot -10%(n7, +7/=0) FF -27%(n7, +7/=0) DSP -79%(n6, +6/=0) LUT dsp -27%(n6, +5/=0)
+J_PSO DCR/ PSO+BWO C | coût -60%(n3, +3/=0) LUT csd -68%(n3, +3/=0) Fmax 20ns +51%(n3, +3/=0) Pdyn -67%(n3, +3/=0) Ptot -12%(n3, +3/=0) FF -28%(n3, +3/=0) DSP -82%(n3, +3/=0) LUT dsp +21%(n3, +1/=0)
+J_PSO DCR/ PSO+BWO table10 | coût -63%(n10, +10/=0) LUT csd -69%(n10, +10/=0) Fmax 20ns +39%(n10, +10/=0) Pdyn -67%(n10, +10/=0) Ptot -11%(n10, +10/=0) FF -27%(n10, +10/=0) DSP -78%(n10, +10/=0) LUT dsp -26%(n10, +6/=0)
+J_PSO DCR/ NSGA-II (standard) B1-B15 | coût -13%(n6, +6/=0) LUT csd -21%(n6, +5/=0) Fmax 20ns +0%(n6, +3/=0) Pdyn -12%(n6, +3/=3) Ptot -1%(n6, +3/=3) FF -8%(n6, +6/=0) DSP -100%(n3, +2/=1) LUT dsp -31%(n3, +3/=0)
+J_PSO DCR/ NSGA-II (standard) B1-5,8-10 | coût -10%(n4, +4/=0) LUT csd -11%(n4, +3/=0) Fmax 20ns -4%(n4, +1/=0) Pdyn +0%(n4, +1/=3) Ptot +0%(n4, +1/=3) FF -6%(n4, +4/=0) DSP +0%(n1, +0/=1) LUT dsp -31%(n1, +1/=0)
+J_PSO DCR/ NSGA-II (standard) B ordres5-8 | coût -66%(n2, +2/=0) LUT csd -82%(n2, +2/=0) Fmax 20ns +53%(n2, +2/=0) Pdyn -76%(n2, +2/=0) Ptot -12%(n2, +2/=0) FF -23%(n2, +2/=0) DSP -100%(n2, +2/=0) LUT dsp -40%(n2, +2/=0)
+J_PSO DCR/ NSGA-II (standard) table10 | coût -60%(n3, +3/=0) LUT csd -79%(n3, +2/=0) Fmax 20ns +51%(n3, +3/=0) Pdyn -73%(n3, +2/=1) Ptot -10%(n3, +2/=1) FF -20%(n3, +3/=0) DSP -100%(n3, +2/=1) LUT dsp -31%(n3, +3/=0)
+J_PSO DCR/ LS+rounding B1-B15 | coût -8%(n15, +11/=4) LUT csd -7%(n15, +11/=4) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +0%(n15, +7/=4) Pdyn -20%(n15, +8/=7) Ptot -1%(n15, +9/=6) FF +0%(n15, +7/=8) DSP -64%(n6, +6/=0) LUT dsp -35%(n7, +5/=0)
+J_PSO DCR/ LS+rounding B1-5,8-10 | coût -2%(n8, +4/=4) LUT csd -2%(n8, +4/=4) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +0%(n8, +2/=4) Pdyn +0%(n8, +1/=7) Ptot +0%(n8, +2/=6) FF +0%(n8, +0/=8) LUT dsp -48%(n1, +1/=0)
+J_PSO DCR/ LS+rounding B ordres5-8 | coût -35%(n7, +7/=0) LUT csd -45%(n7, +7/=0) Fmax 20ns +17%(n7, +5/=0) Pdyn -43%(n7, +7/=0) Ptot -4%(n7, +7/=0) FF -21%(n7, +7/=0) DSP -64%(n6, +6/=0) LUT dsp -34%(n6, +4/=0)
+J_PSO DCR/ LS+rounding C | coût -36%(n3, +3/=0) LUT csd -47%(n3, +3/=0) Fmax 20ns +17%(n3, +3/=0) Pdyn -50%(n3, +3/=0) Ptot -5%(n3, +3/=0) FF -27%(n3, +3/=0) DSP -20%(n3, +2/=0) LUT dsp -54%(n3, +2/=0)
+J_PSO DCR/ LS+rounding table10 | coût -36%(n10, +10/=0) LUT csd -46%(n10, +10/=0) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +14%(n10, +7/=0) Pdyn -47%(n10, +10/=0) Ptot -5%(n10, +10/=0) FF -22%(n10, +9/=1) DSP -29%(n9, +8/=0) LUT dsp -42%(n10, +7/=0)
+J_PSO DCR/ Q-NSGA-II B1-B15 | coût +0%(n15, +6/=8) LUT csd +0%(n15, +6/=8) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +0%(n15, +5/=8) Pdyn +0%(n15, +5/=9) Ptot +0%(n15, +5/=10) FF +0%(n15, +5/=9) DSP -8%(n6, +3/=1) LUT dsp -33%(n7, +5/=1)
+J_PSO DCR/ Q-NSGA-II B1-5,8-10 | coût +0%(n8, +0/=8) LUT csd +0%(n8, +0/=8) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +0%(n8, +0/=8) Pdyn +0%(n8, +0/=8) Ptot +0%(n8, +0/=8) FF +0%(n8, +0/=8) DSP +0%(n1, +0/=1) LUT dsp +0%(n1, +0/=1)
+J_PSO DCR/ Q-NSGA-II B ordres5-8 | coût -15%(n7, +6/=0) LUT csd -23%(n7, +6/=0) Fmax 20ns +6%(n7, +5/=0) Pdyn -20%(n7, +5/=1) Ptot -3%(n7, +5/=2) FF -13%(n7, +5/=1) DSP -17%(n5, +3/=0) LUT dsp -35%(n6, +5/=0)
+J_PSO DCR/ Q-NSGA-II C | coût +2%(n3, +1/=0) LUT csd -15%(n3, +2/=0) Fmax 20ns +16%(n3, +2/=0) Pdyn -17%(n3, +2/=1) Ptot -1%(n3, +2/=0) FF -10%(n3, +3/=0) DSP -50%(n1, +1/=0) LUT dsp -40%(n3, +3/=0)
+J_PSO DCR/ Q-NSGA-II table10 | coût -11%(n10, +6/=1) LUT csd -21%(n10, +7/=1) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +7%(n10, +6/=1) Pdyn -20%(n10, +7/=2) Ptot -1%(n10, +6/=3) FF -13%(n10, +8/=1) DSP -17%(n7, +4/=1) LUT dsp -36%(n10, +8/=1)
+J_NSGA DCR/ PSO+BWO B1-B15 | coût -62%(n15, +15/=0) LUT csd -64%(n15, +15/=0) Fmax 20ns +39%(n15, +14/=0) Pdyn -70%(n15, +15/=0) Ptot -8%(n15, +15/=0) FF -16%(n15, +15/=0) DSP -100%(n3, +3/=0) LUT dsp -26%(n3, +2/=0)
+J_NSGA DCR/ PSO+BWO B1-5,8-10 | coût -55%(n8, +8/=0) LUT csd -56%(n8, +8/=0) Fmax 20ns +34%(n8, +7/=0) Pdyn -55%(n8, +8/=0) Ptot -3%(n8, +8/=0) FF -7%(n8, +8/=0) DSP -75%(n1, +1/=0) LUT dsp +21%(n1, +0/=0)
+J_NSGA DCR/ PSO+BWO B ordres5-8 | coût -67%(n7, +7/=0) LUT csd -79%(n7, +7/=0) Fmax 20ns +59%(n7, +7/=0) Pdyn -79%(n7, +7/=0) Ptot -13%(n7, +7/=0) FF -24%(n7, +7/=0) DSP -100%(n2, +2/=0) LUT dsp -27%(n2, +2/=0)
+J_NSGA DCR/ PSO+BWO C | coût -61%(n3, +3/=0) LUT csd -66%(n3, +3/=0) Fmax 20ns +52%(n3, +3/=0) Pdyn -64%(n3, +3/=0) Ptot -12%(n3, +3/=0) FF -25%(n3, +3/=0)
+J_NSGA DCR/ PSO+BWO table10 | coût -65%(n10, +10/=0) LUT csd -78%(n10, +10/=0) Fmax 20ns +59%(n10, +10/=0) Pdyn -77%(n10, +10/=0) Ptot -13%(n10, +10/=0) FF -25%(n10, +10/=0) DSP -100%(n3, +3/=0) LUT dsp -26%(n3, +2/=0)
+J_NSGA DCR/ NSGA-II (standard) B1-B15 | coût -44%(n15, +15/=0) LUT csd -43%(n15, +13/=0) Fmax 20ns +24%(n15, +13/=0) Pdyn -40%(n15, +11/=4) Ptot -3%(n15, +12/=3) FF -8%(n15, +12/=3) DSP -50%(n2, +1/=1) LUT dsp -48%(n2, +2/=0)
+J_NSGA DCR/ NSGA-II (standard) B1-5,8-10 | coût -16%(n8, +8/=0) LUT csd -26%(n8, +6/=0) Fmax 20ns +7%(n8, +6/=0) Pdyn -12%(n8, +4/=4) Ptot -1%(n8, +5/=3) FF -4%(n8, +5/=3) DSP +0%(n1, +0/=1) LUT dsp -31%(n1, +1/=0)
+J_NSGA DCR/ NSGA-II (standard) B ordres5-8 | coût -54%(n7, +7/=0) LUT csd -64%(n7, +7/=0) Fmax 20ns +51%(n7, +7/=0) Pdyn -67%(n7, +7/=0) Ptot -8%(n7, +7/=0) FF -20%(n7, +7/=0) DSP -100%(n1, +1/=0) LUT dsp -66%(n1, +1/=0)
+J_NSGA DCR/ NSGA-II (standard) C | coût -48%(n3, +3/=0) LUT csd -52%(n3, +3/=0) Fmax 20ns +61%(n3, +3/=0) Pdyn -55%(n3, +3/=0) Ptot -7%(n3, +3/=0) FF -20%(n3, +3/=0)
+J_NSGA DCR/ NSGA-II (standard) table10 | coût -50%(n10, +10/=0) LUT csd -62%(n10, +9/=0) Fmax 20ns +53%(n10, +10/=0) Pdyn -65%(n10, +9/=1) Ptot -8%(n10, +9/=1) FF -20%(n10, +10/=0) DSP -50%(n2, +1/=1) LUT dsp -48%(n2, +2/=0)
+J_NSGA DCR/ LS+rounding B1-B15 | coût -15%(n15, +12/=3) LUT csd -20%(n15, +12/=3) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +12%(n15, +10/=3) Pdyn -33%(n15, +9/=6) Ptot -1%(n15, +9/=6) FF +0%(n15, +7/=7) DSP -100%(n3, +3/=0) LUT dsp -41%(n4, +3/=0)
+J_NSGA DCR/ LS+rounding B1-5,8-10 | coût -4%(n8, +5/=3) LUT csd -3%(n8, +5/=3) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +2%(n8, +4/=3) Pdyn +0%(n8, +2/=6) Ptot +0%(n8, +3/=5) FF +0%(n8, +0/=7) LUT dsp -48%(n1, +1/=0)
+J_NSGA DCR/ LS+rounding B ordres5-8 | coût -29%(n7, +7/=0) LUT csd -45%(n7, +7/=0) Fmax 20ns +17%(n7, +6/=0) Pdyn -50%(n7, +7/=0) Ptot -3%(n7, +6/=1) FF -17%(n7, +7/=0) DSP -100%(n3, +3/=0) LUT dsp -33%(n3, +2/=0)
+J_NSGA DCR/ LS+rounding C | coût -39%(n3, +3/=0) LUT csd -41%(n3, +3/=0) Fmax 20ns +23%(n3, +3/=0) Pdyn -45%(n3, +3/=0) Ptot -6%(n3, +3/=0) FF -33%(n3, +3/=0) DSP +17%(n1, +0/=0) LUT dsp -74%(n1, +1/=0)
+J_NSGA DCR/ LS+rounding table10 | coût -33%(n10, +10/=0) LUT csd -43%(n10, +10/=0) LUT const -21%(n1, +1/=0) LUT 5ns -13%(n1, +1/=0) Fmax 5ns -6%(n1, +0/=0) Fmax 20ns +19%(n10, +9/=0) Pdyn -48%(n10, +10/=0) Ptot -5%(n10, +10/=0) FF -22%(n10, +9/=1) DSP -58%(n4, +3/=0) LUT dsp -48%(n5, +4/=0)
+J_NSGA DCR/ Q-NSGA-II B1-B15 | coût +0%(n15, +6/=5) LUT csd +0%(n15, +4/=5) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +0%(n15, +6/=5) Pdyn +0%(n15, +5/=7) Ptot +0%(n15, +5/=8) FF +0%(n15, +4/=9) DSP +0%(n1, +0/=1) LUT dsp +15%(n2, +0/=1)
+J_NSGA DCR/ Q-NSGA-II B1-5,8-10 | coût +0%(n8, +0/=5) LUT csd +0%(n8, +0/=5) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +0%(n8, +1/=5) Pdyn +0%(n8, +0/=6) Ptot +0%(n8, +0/=7) FF +0%(n8, +0/=8) DSP +0%(n1, +0/=1) LUT dsp +0%(n1, +0/=1)
+J_NSGA DCR/ Q-NSGA-II B ordres5-8 | coût -9%(n7, +6/=0) LUT csd -20%(n7, +4/=0) Fmax 20ns +26%(n7, +5/=0) Pdyn -25%(n7, +5/=1) Ptot -1%(n7, +5/=1) FF -13%(n7, +4/=1) LUT dsp +30%(n1, +0/=0)
+J_NSGA DCR/ Q-NSGA-II C | coût +9%(n3, +1/=0) LUT csd +14%(n3, +1/=0) Fmax 20ns +9%(n3, +2/=0) Pdyn +0%(n3, +1/=2) Ptot +1%(n3, +1/=0) FF -13%(n3, +3/=0)
+J_NSGA DCR/ Q-NSGA-II table10 | coût -7%(n10, +6/=1) LUT csd -10%(n10, +5/=1) LUT const +0%(n1, +0/=1) LUT 5ns +0%(n1, +0/=1) Fmax 5ns +0%(n1, +0/=1) Fmax 20ns +11%(n10, +7/=1) Pdyn -22%(n10, +6/=3) Ptot -1%(n10, +6/=2) FF -13%(n10, +7/=1) DSP +0%(n1, +0/=1) LUT dsp +15%(n2, +0/=1)
+151 rang coût/LUT Vivado csd 0.9503952261717752 yosys/vivado 0.9895701079345872
+119 0.934215000989258

@@ -1,0 +1,15 @@
+% Tableau 1 : coefficients publies, reevalues avec NOTRE esperance de MSE et NOTRE modele de cout (E_req = 0,1).
+% Les MSE imprimees dans ces articles ne sont pas reprises : autre signal d'entree, autre variance.
+\begin{table}[t]\centering\footnotesize
+\caption{Filters published in recent identification papers, re-evaluated with the expected MSE $J$ of Eq.~(2) and the cost model of Section~3.3 ($E_{\mathrm{req}}=0.1$). The published coefficients have four decimals. ``Rounded'' is the cheapest uniform rounding of the published coefficients that keeps $J$ within 5\,\% of the re-evaluated value. DCR values are medians over 30 runs. The published methods minimize the MSE only and were not designed for a low cost.}\label{tab:published}
+\begin{tabular}{@{}llcccccccc@{}}\toprule
+ & & & & \multicolumn{2}{c}{Published filter, cost} & \multicolumn{2}{c}{DCR, cost} & \multicolumn{2}{c}{Change (\%)}\\
+System & Source & $J$ & $J/J^\star$ & as printed & rounded & $J\le J_{\mathrm{pub}}$ & $J\le1.05J_{\mathrm{pub}}$ & vs printed & vs rounded\\\midrule
+B1 & HSFOADE \cite{ekincihsf} & $5.249\times10^{-2}$ & 1.04 & 622 & 257 & 212 & 201 & $-66$ & $-22$\\
+B1 & EAO \cite{cinar} & $5.199\times10^{-2}$ & 1.03 & 586 & 220 & 212 & 201 & $-64$ & $-9$\\
+B1 & PS-AOA \cite{ekincipsaoa} & $5.131\times10^{-2}$ & 1.02 & 499 & 226 & 212 & 201 & $-58$ & $-11$\\
+B3 & EAO \cite{cinar} & $3.734\times10^{-3}$ & 1.07 & 712 & 409 & 356 & 333 & $-50$ & $-19$\\
+Ex3 & EAO \cite{cinar} & $1.792\times10^{-2}$ & 1.00 & 1617 & 523 & 719 & 523 & $-56$ & $0$\\
+B6 & HSFOADE \cite{ekincihsf} & $1.634\times10^{-5}$ & 1.01 & 2012 & 1351 & 1417 & 1258 & $-30$ & $-7$\\
+Ex2 & PS-AOA \cite{ekincipsaoa} & $9.461\times10^{-4}$ & 2.01 & 2814 & 1632 & 747 & 715 & $-73$ & $-56$\\
+\bottomrule\end{tabular}\end{table}
