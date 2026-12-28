@@ -1,5 +1,7 @@
 # Low-cost fixed-point IIR filters: code and data
 
+Archive on Zenodo: https://doi.org/10.5281/zenodo.25719446
+
 Code, random seeds, protocols, raw results and Verilog files for the manuscript *Exploiting near-equivalent neighbouring solutions for low-cost fixed-point IIR filters: from evolutionary search to compensated descent* (M. Zelmat, E.-S. Lamini, H. Belbachir, S. Tagzout, A. Belouchrani).
 
 The methods look for fixed-point IIR filters with a good compromise between the mean square error (MSE) and the hardware cost:
@@ -100,4 +102,4 @@ The seeds are set in the scripts. The protocols were written before the computat
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data, tables, figures and protocols: CC BY 4.0 (`LICENSE-DATA.md`). To cite this repository, see `CITATION.cff`.
+Code: MIT (`LICENSE`). Data, tables, figures and protocols: CC BY 4.0 (`LICENSE-DATA.md`). To cite this repository, use the DOI of the Zenodo archive, https://doi.org/10.5281/zenodo.25719446, see `CITATION.cff`.
